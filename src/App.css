@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Inter, Arial, sans-serif;
+}
+
+::selection {
+    background-color: #fc4c02;
+    color: #ffffff;
+}
+
+/* Fade in and move upward */
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Simple fade in */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Floating effect */
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Reusable animation classes */
+.animate-fade-up {
+    opacity: 0;
+    transform: translateY(24px);
+}
+
+.animate-fade-up.is-visible {
+    animation: fade-up 0.7s ease-out both;
+}
+
+.animate-fade-in {
+    animation: fade-in 0.8s ease-out both;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Optional animation delays */
+.animation-delay-200 {
+    animation-delay: 200ms;
+}
+
+.animation-delay-400 {
+    animation-delay: 400ms;
+}
+
+.animation-delay-600 {
+    animation-delay: 600ms;
+}
+
+/* Reusable hover effects */
+.hover-lift {
+    transition:
+        transform 250ms ease,
+        border-color 250ms ease,
+        background-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+.hover-orange-glow {
+    transition: box-shadow 250ms ease;
+}
+
+.hover-orange-glow:hover {
+    box-shadow: 0 0 24px rgb(252 76 2 / 15%);
+}
+
+/* Respect reduced-motion accessibility settings */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
