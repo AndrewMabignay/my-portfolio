@@ -1,5 +1,7 @@
 import { ArrowUpRight, Code2 } from "lucide-react";
 
+const skills = ["Laravel", "PHP", "React", "TypeScript", "MySQL", "PostgreSQL"];
+
 export default function Hero() {
     return (
         <section
@@ -9,19 +11,25 @@ export default function Hero() {
             <div className="mx-auto w-full max-w-6xl">
                 {/* Introduction */}
                 <p className="animate-fade-up mb-6 text-sm font-medium tracking-wide text-neutral-400">
-                    Computer Science Student · Aspiring Developer
+                    Full-Stack Web Developer · Computer Science Student
                 </p>
+
                 {/* Main Heading */}
                 <h1 className="animate-fade-up animation-delay-200 max-w-4xl text-5xl font-bold leading-tight tracking-tight sm:text-6xl md:text-8xl">
-                    Turning Ideas Into{" "}
-                    <span className="text-[#FC4C02]">Digital Solutions.</span>
+                    Building Web Apps
+                    <br />
+                    That Solve{" "}
+                    <span className="text-[#FC4C02]">Real Problems.</span>
                 </h1>
+
                 {/* Description */}
                 <p className="animate-fade-up animation-delay-400 mt-6 max-w-2xl text-base leading-7 text-neutral-400 sm:text-lg">
-                    I build web and mobile applications using modern
-                    technologies, focusing on practical solutions, clean
-                    interfaces, and reliable functionality.
+                    I'm a developer specializing in Laravel, PHP, React, and
+                    TypeScript. I build practical web and mobile applications
+                    with reliable backend systems, database integration, and
+                    intuitive user interfaces.
                 </p>
+
                 {/* Buttons */}
                 <div className="animate-fade-up animation-delay-600 mt-8 flex flex-wrap gap-4">
                     <a
@@ -31,6 +39,7 @@ export default function Hero() {
                         View My Projects
                         <ArrowUpRight size={18} />
                     </a>
+
                     <a
                         href="https://github.com/AndrewMabignay"
                         target="_blank"
@@ -41,19 +50,20 @@ export default function Hero() {
                         GitHub
                     </a>
                 </div>
+
                 {/* Technologies */}
                 <div className="animate-fade-up animation-delay-600 mt-16 flex flex-wrap gap-x-10 gap-y-5 border-t border-neutral-800 pt-8">
-                    {["React", "Laravel", "MySQL", "JavaScript"].map(
-                        (skill, index) => (
-                            <span
-                                key={skill}
-                                style={{ animationDelay: `${index * 150}ms` }}
-                                className="animate-fade-up text-sm font-medium text-neutral-400 transition-colors duration-200 hover:text-[#FC4C02]"
-                            >
-                                {skill}
-                            </span>
-                        ),
-                    )}
+                    {skills.map((skill, index) => (
+                        <span
+                            key={skill}
+                            style={{
+                                animationDelay: `${index * 150}ms`,
+                            }}
+                            className="animate-fade-up text-sm font-medium text-neutral-400 transition-colors duration-200 hover:text-[#FC4C02]"
+                        >
+                            {skill}
+                        </span>
+                    ))}
                 </div>
             </div>
         </section>

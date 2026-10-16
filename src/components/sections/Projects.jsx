@@ -5,29 +5,26 @@ const projects = [
         title: "C.Y.C.L.E.",
         category: "Web & Mobile Application",
         description:
-            "A bicycle assistance platform that helps cyclists request nearby mechanics through real-time geolocation, mechanic dispatch, and service tracking.",
-        technologies: ["Laravel", "React", "MySQL", "Android"],
+            "A smart cyclist assistance platform that connects cyclists experiencing bicycle mechanical problems with nearby mechanics through geolocation, mechanic dispatch, real-time service tracking, and communication.",
+        technologies: [
+            "Laravel",
+            "React",
+            "TypeScript",
+            "PostgreSQL",
+            "Android",
+            "MapLibre",
+        ],
         image: "/images/cycle-project.png",
         github: "https://github.com/AndrewMabignay",
-        demo: "",
+        demo: "https://mechanic-app-react.vercel.app/",
     },
     {
-        title: "Inventory & POS System",
+        title: "AICS Management System",
         category: "Web Application",
         description:
-            "An inventory and point-of-sale application for managing products, stock levels, suppliers, purchases, and sales transactions.",
-        technologies: ["Laravel", "React", "TypeScript", "MySQL"],
-        image: "/images/inventory-project.png",
-        github: "https://github.com/AndrewMabignay",
-        demo: "",
-    },
-    {
-        title: "Mini E-commerce",
-        category: "Web Application",
-        description:
-            "An online shopping application designed for browsing products, managing shopping carts, and processing customer orders.",
-        technologies: ["React", "Laravel", "MySQL"],
-        image: "/images/ecommerce-project.png",
+            "A municipal assistance management system developed to support the management of assistance records and related administrative workflows using Laravel and Livewire.",
+        technologies: ["Laravel", "Livewire", "PHP", "PostgreSQL"],
+        image: "/images/aics-project.png",
         github: "https://github.com/AndrewMabignay",
         demo: "",
     },
@@ -43,7 +40,7 @@ export default function Projects() {
                 {/* Section Heading */}
                 <div className="animate-fade-up mb-12">
                     <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#FC4C02]">
-                        My Recent Work
+                        My Work
                     </p>
 
                     <h2 className="text-3xl font-bold sm:text-4xl md:text-5xl">
@@ -52,18 +49,20 @@ export default function Projects() {
                     </h2>
 
                     <p className="mt-4 max-w-2xl leading-7 text-neutral-400">
-                        A selection of applications I have developed or am
-                        currently working on to improve my software development
-                        skills.
+                        A selection of projects where I applied my skills in web
+                        development, database management, API integration, and
+                        practical software solutions.
                     </p>
                 </div>
 
                 {/* Project Cards */}
-                <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+                <div className="grid gap-7 md:grid-cols-2">
                     {projects.map((project, index) => (
                         <article
                             key={project.title}
-                            style={{ animationDelay: `${index * 180}ms` }}
+                            style={{
+                                animationDelay: `${index * 180}ms`,
+                            }}
                             className="group animate-fade-up overflow-hidden rounded-xl border border-neutral-800 bg-neutral-950 transition-all duration-300 hover:-translate-y-2 hover:border-[#FC4C02]/50 hover:shadow-[0_0_28px_rgba(252,76,2,0.10)]"
                         >
                             {/* Project Image */}
@@ -72,7 +71,7 @@ export default function Projects() {
                                     src={project.image}
                                     alt={`${project.title} screenshot`}
                                     loading="lazy"
-                                    className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                                    className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                                 />
                             </div>
 
@@ -112,10 +111,7 @@ export default function Projects() {
                                     >
                                         <Code2 size={17} />
                                         Source Code
-                                        <ArrowUpRight
-                                            size={15}
-                                            className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                                        />
+                                        <ArrowUpRight size={15} />
                                     </a>
 
                                     {project.demo && (

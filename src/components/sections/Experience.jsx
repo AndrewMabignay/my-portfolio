@@ -3,12 +3,12 @@ import { BriefcaseBusiness, GraduationCap, MapPin } from "lucide-react";
 const experiences = [
     {
         type: "experience",
-        role: "Student Assistant",
-        organization: "MIS Department — NCBA Taytay",
-        period: "Current",
+        role: "IT Intern / OJT",
+        organization: "Municipality of Angono, Rizal",
+        period: "OJT / Practicum",
         description:
-            "Assist with tasks and activities within the Management Information Systems department.",
-        location: "Taytay, Rizal",
+            "Contributed to the development of the AICS Management System using Laravel, Livewire, and PostgreSQL to support assistance record management and administrative workflows.",
+        location: "Angono, Rizal",
     },
     {
         type: "experience",
@@ -20,12 +20,21 @@ const experiences = [
         location: "",
     },
     {
+        type: "experience",
+        role: "Student Assistant",
+        organization: "MIS Department — NCBA Taytay",
+        period: "Student Assistant",
+        description:
+            "Assist with tasks and activities within the Management Information Systems department while supporting day-to-day departmental operations.",
+        location: "Taytay, Rizal",
+    },
+    {
         type: "education",
         role: "BS Computer Science",
         organization: "National College of Business and Arts",
         period: "2023 – 2027",
         description:
-            "Studying computer science with a focus on programming, software development, databases, and application development.",
+            "Currently pursuing a degree in Computer Science, developing skills in programming, web development, database management, and software application development.",
         location: "Taytay, Rizal",
     },
 ];

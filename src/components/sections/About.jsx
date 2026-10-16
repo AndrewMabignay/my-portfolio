@@ -1,27 +1,36 @@
-import { Code2, GraduationCap, Laptop } from "lucide-react";
+import { Code2, Database, GraduationCap } from "lucide-react";
 
 const highlights = [
     {
         icon: Code2,
-        title: "Web Development",
+        title: "Full-Stack Development",
         description:
-            "Building responsive web applications with modern frontend and backend technologies.",
+            "Building web applications using Laravel, PHP, React, and TypeScript, from backend logic to responsive user interfaces.",
     },
     {
-        icon: Laptop,
-        title: "Problem Solving",
+        icon: Database,
+        title: "Backend & Database Development",
         description:
-            "Turning real-world problems into practical software solutions.",
+            "Developing REST APIs, managing relational databases, and implementing application features that support real-world workflows.",
     },
     {
         icon: GraduationCap,
-        title: "Continuous Learning",
+        title: "Continuous Improvement",
         description:
-            "Improving my programming skills and exploring new technologies.",
+            "Applying my skills through real-world projects while continuously improving my coding practices and exploring new technologies.",
     },
 ];
 
-const technologies = ["React", "Laravel", "PHP", "MySQL", "JavaScript"];
+const technologies = [
+    "Laravel",
+    "PHP",
+    "React",
+    "TypeScript",
+    "MySQL",
+    "PostgreSQL",
+    "Livewire",
+    "Git",
+];
 
 export default function About() {
     return (
@@ -46,22 +55,25 @@ export default function About() {
                     {/* About Description */}
                     <div className="animate-fade-up animation-delay-200">
                         <h3 className="mb-5 text-2xl font-semibold">
-                            Passionate About Building Useful Applications
+                            Turning Ideas Into Practical Solutions
                         </h3>
 
                         <p className="mb-4 leading-8 text-neutral-400">
-                            I'm a Computer Science student with an interest in
-                            software development, particularly in building web
-                            and mobile applications that solve real-world
-                            problems.
+                            I'm a Computer Science student and aspiring
+                            full-stack developer focused on building practical
+                            web and mobile applications. I enjoy turning
+                            requirements into functional systems that solve
+                            real-world problems.
                         </p>
 
                         <p className="leading-8 text-neutral-400">
-                            I work with technologies such as React, Laravel,
-                            PHP, and MySQL. I enjoy learning new tools, solving
-                            programming challenges, and developing applications
-                            with practical features and user-friendly
-                            interfaces.
+                            My project experience includes C.Y.C.L.E., a cyclist
+                            assistance platform with geolocation and real-time
+                            service tracking, and an AICS management system
+                            built with Laravel and Livewire. These projects have
+                            helped me develop my skills in backend development,
+                            database management, API integration, and user
+                            interface development.
                         </p>
 
                         {/* Technology Badges */}

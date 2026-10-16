@@ -1,4 +1,11 @@
-import { Code2, Globe, Database, Wrench, Smartphone } from "lucide-react";
+import {
+    Code2,
+    Globe,
+    Database,
+    Wrench,
+    Smartphone,
+    Server,
+} from "lucide-react";
 
 const skillCategories = [
     {
@@ -13,13 +20,13 @@ const skillCategories = [
     },
     {
         title: "Backend Development",
-        icon: Database,
-        skills: ["Laravel", "ASP.NET Core", "Flask", "REST API"],
+        icon: Server,
+        skills: ["Laravel", "Livewire", "ASP.NET Core", "Flask", "REST APIs"],
     },
     {
         title: "Database Management",
         icon: Database,
-        skills: ["MySQL", "SQL Server"],
+        skills: ["MySQL", "PostgreSQL", "SQL Server", "Database Design"],
     },
     {
         title: "Mobile Development",
@@ -29,7 +36,14 @@ const skillCategories = [
     {
         title: "Tools & Technologies",
         icon: Wrench,
-        skills: ["Git", "GitHub", "Postman", "VS Code", "Android Studio"],
+        skills: [
+            "Git",
+            "GitHub",
+            "Postman",
+            "VS Code",
+            "Android Studio",
+            "Vite",
+        ],
     },
 ];
 
@@ -51,9 +65,9 @@ export default function Skills() {
                     </h2>
 
                     <p className="mt-4 max-w-2xl leading-7 text-neutral-400">
-                        Technologies and tools I use to develop applications,
-                        build APIs, manage databases, and solve software
-                        development problems.
+                        Technologies and tools I use to build web and mobile
+                        applications, develop backend services, integrate APIs,
+                        and manage relational databases.
                     </p>
                 </div>
 
@@ -65,7 +79,9 @@ export default function Skills() {
                         return (
                             <div
                                 key={category.title}
-                                style={{ animationDelay: `${index * 120}ms` }}
+                                style={{
+                                    animationDelay: `${index * 120}ms`,
+                                }}
                                 className="group animate-fade-up rounded-xl border border-neutral-800 bg-neutral-900 p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#FC4C02]/50 hover:shadow-[0_0_24px_rgba(252,76,2,0.08)]"
                             >
                                 {/* Category Icon */}

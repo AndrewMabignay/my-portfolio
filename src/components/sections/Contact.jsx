@@ -4,8 +4,8 @@ const contactLinks = [
     {
         icon: Mail,
         title: "Email",
-        value: "your-email@example.com",
-        href: "mailto:your-email@example.com",
+        value: "j.andrewmabignay@gmail.com",
+        href: "mailto:j.andrewmabignay@gmail.com",
     },
     {
         icon: Code2,
@@ -40,7 +40,7 @@ export default function Contact() {
                     </h2>
 
                     <p className="mt-5 max-w-2xl leading-7 text-gray-400">
-                        I'm always open to discussing web development projects,
+                        I'm open to discussing web development projects,
                         collaboration opportunities, and new ideas. Feel free to
                         reach out!
                     </p>
@@ -137,7 +137,7 @@ export default function Contact() {
 
                         {/* Email Button */}
                         <a
-                            href="mailto:your-email@example.com"
+                            href="mailto:j.andrewmabignay@gmail.com"
                             className="mt-8 inline-flex w-fit items-center gap-2 rounded-xl bg-[#FC4C02] px-6 py-3 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#e34402] hover:shadow-[0_0_24px_rgba(252,76,2,0.3)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FC4C02]"
                         >
                             Send Me an Email
