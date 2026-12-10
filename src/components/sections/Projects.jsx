@@ -18,6 +18,24 @@ const projects = [
         github: "https://github.com/AndrewMabignay",
         demo: "https://mechanic-app-react.vercel.app/",
     },
+
+    {
+        title: "BillFlow",
+        category: "Full-Stack Web Application",
+        description:
+            "An automated billing and payment reminder system designed to manage customers, invoices, payments, payment history, and automated notifications. Includes an admin dashboard and customer portal.",
+        technologies: [
+            "Vue.js",
+            "TypeScript",
+            "Express.js",
+            "Prisma",
+            "PostgreSQL",
+            "Tailwind CSS",
+        ],
+        image: "/images/billflow-project.png",
+        github: "https://github.com/AndrewMabignay",
+        demo: "https://billing-flow.netlify.app/",
+    },
     {
         title: "AICS Management System",
         category: "Web Application",
