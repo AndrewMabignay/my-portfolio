@@ -16,17 +16,41 @@ const skillCategories = [
     {
         title: "Frontend Development",
         icon: Globe,
-        skills: ["React", "Angular", "HTML5", "CSS3", "Tailwind CSS"],
+        skills: [
+            "React",
+            "Vue.js",
+            "Angular",
+            "HTML5",
+            "CSS3",
+            "Tailwind CSS",
+            "Pinia",
+            "Vue Router",
+        ],
     },
     {
         title: "Backend Development",
         icon: Server,
-        skills: ["Laravel", "Livewire", "ASP.NET Core", "Flask", "REST APIs"],
+        skills: [
+            "Laravel",
+            "Livewire",
+            "Node.js",
+            "Express.js",
+            "ASP.NET Core",
+            "Flask",
+            "REST APIs",
+            "JWT Authentication",
+        ],
     },
     {
         title: "Database Management",
         icon: Database,
-        skills: ["MySQL", "PostgreSQL", "SQL Server", "Database Design"],
+        skills: [
+            "MySQL",
+            "PostgreSQL",
+            "SQL Server",
+            "Prisma ORM",
+            "Database Design",
+        ],
     },
     {
         title: "Mobile Development",
@@ -43,6 +67,8 @@ const skillCategories = [
             "VS Code",
             "Android Studio",
             "Vite",
+            "Docker",
+            "Zod",
         ],
     },
 ];

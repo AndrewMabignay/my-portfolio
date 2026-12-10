@@ -59,11 +59,10 @@ export default function About() {
                         </h3>
 
                         <p className="mb-4 leading-8 text-neutral-400">
-                            I'm a Computer Science student and aspiring
-                            full-stack developer focused on building practical
-                            web and mobile applications. I enjoy turning
-                            requirements into functional systems that solve
-                            real-world problems.
+                            I'm a full-stack developer focused on building
+                            practical web and mobile applications. I enjoy
+                            turning requirements into functional systems that
+                            solve real-world problems.
                         </p>
 
                         <p className="leading-8 text-neutral-400">

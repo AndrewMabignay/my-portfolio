@@ -11,7 +11,7 @@ export default function Hero() {
             <div className="mx-auto w-full max-w-6xl">
                 {/* Introduction */}
                 <p className="animate-fade-up mb-6 text-sm font-medium tracking-wide text-neutral-400">
-                    Full-Stack Web Developer · Computer Science Student
+                    Full-Stack Web Developer
                 </p>
 
                 {/* Main Heading */}
