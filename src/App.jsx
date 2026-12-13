@@ -1,4 +1,7 @@
 import "./App.css";
+import { useEffect } from "react";
+import { Toaster } from "sonner";
+
 import Navbar from "./components/layout/Navbar";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
@@ -7,7 +10,6 @@ import Projects from "./components/sections/Projects";
 import Experience from "./components/sections/Experience";
 import Contact from "./components/sections/Contact";
 import Footer from "./components/layout/Footer";
-import { useEffect } from "react";
 
 export default function App() {
     useEffect(() => {
@@ -35,6 +37,25 @@ export default function App() {
 
     return (
         <>
+            <Toaster
+                position="bottom-right"
+                richColors
+                closeButton
+                duration={4000}
+                theme="dark"
+                toastOptions={{
+                    classNames: {
+                        toast: "portfolio-toast",
+                        title: "portfolio-toast-title",
+                        description: "portfolio-toast-description",
+                        closeButton: "portfolio-toast-close",
+                        success: "portfolio-toast-success",
+                        error: "portfolio-toast-error",
+                        loading: "portfolio-toast-loading",
+                    },
+                }}
+            />
+
             <Navbar />
 
             <main>
